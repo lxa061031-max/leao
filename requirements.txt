@@ -1,0 +1,6 @@
+# 优先使用已经能运行原实验的Conda环境，不要求重新安装或升级。
+torch>=2.0
+numpy>=1.23
+scipy>=1.9
+scikit-learn>=1.1
+matplotlib>=3.6

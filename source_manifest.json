@@ -1,0 +1,18 @@
+{
+  "model": "Defense CNN-SE-LSTM, six classes",
+  "source": "final_seed2_comparison/main.py",
+  "source_sha256": "31c79e7a6070c8addecd36ccfb12cc7e5529256f63497e66af6d60e6475954b8",
+  "copied_training_sha256": "31c79e7a6070c8addecd36ccfb12cc7e5529256f63497e66af6d60e6475954b8",
+  "exact_class_ast_matches": [
+    "ConvBlock",
+    "SEBlock",
+    "PaperCNN",
+    "TemporalHead"
+  ],
+  "stored_experiment_parameter_count": 252878,
+  "architecture_record_source": "final_seed2_comparison/results/seed2_20261123_094350_846447/proposed/architecture.json",
+  "validation": "AST parse and class equivalence only",
+  "model_forward_executed": false,
+  "training_started": false,
+  "remote_upload_completed": false
+}
